@@ -1,0 +1,7 @@
+Commit 4b6a049 | Calculator.divide: exception message changed to Test message | mvn -o -B test
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+Commit 67173f1 | Calculator.divide: exception message changed to Test message | mvn -o -B test
+[ERROR] mn.edu.must.sqat.CalculatorTest.divideByZeroThrows -- Time elapsed: 0.070 s <<< FAILURE!
+[ERROR] Tests run: 12, Failures: 1, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE
