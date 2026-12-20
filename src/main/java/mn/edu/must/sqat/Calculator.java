@@ -20,7 +20,11 @@ public final class Calculator {
         return a * b;
     }
 
-    /** Бутархай хэсгийг тэг рүү тасалж бүхэл ногдворыг буцаана. */
+    /**
+     * Бутархай хэсгийг тэг рүү тасалж бүхэл ногдворыг буцаана.
+     *
+     * @throws IllegalArgumentException хуваагч {@code b} тэг бол
+     */
     public int divide(int a, int b) {
         if (b == 0) {
             throw new IllegalArgumentException("0-д хуваах боломжгүй");
